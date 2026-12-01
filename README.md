@@ -1,38 +1,30 @@
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/marketing-analytics-powerbi/design-preview/assets/header.svg" width="100%" alt="Marketing Analytics - animated funnel header" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/marketing-analytics-powerbi/design-preview/assets/header.svg" width="100%" alt="Marketing Analytics - editorial poster header" />
 
-<div align="center">
+<br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=F472B6&center=true&vCenter=true&width=560&lines=Optimizing+marketing+spend;Regional+performance;Power+Query+%2B+star+schema+%2B+DAX)](https://github.com/Asmaa-zaher/marketing-analytics-powerbi)
+*An analytics solution built to **optimize marketing spend and regional performance** — told as a short study in three parts.*
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power_Query-F472B6?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-F472B6?style=for-the-badge)
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/marketing-analytics-powerbi/design-preview/assets/divider.svg" width="100%" alt="" />
 
-</div>
+## 01 · The toolkit
 
-## 🎯 The campaign
+`Power BI` `Power Query` `DAX` `Star schema`
 
-An analytics solution built to **optimize marketing spend and regional performance**.
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/marketing-analytics-powerbi/design-preview/assets/divider.svg" width="100%" alt="" />
 
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/marketing-analytics-powerbi/design-preview/assets/journey.svg" width="100%" alt="Data to insight to action - animated flow" />
-
-## 🧱 What I built
+## 02 · The build
 
 - Data cleaned and normalized in Power Query
 - Star schema data model
 - DAX measures to support decisions
 
-## 🛠️ Tools and skills
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/marketing-analytics-powerbi/design-preview/assets/divider.svg" width="100%" alt="" />
 
-`Power BI` `Power Query` `DAX` `Star schema`
-
-## 🖼️ Dashboard preview
+## 03 · The dashboard
 
 <!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
 > 🖼️ Dashboard images coming soon.
 
-## 👤 About the author
+<br>
 
-Built by [Asmaa Zaher](https://github.com/Asmaa-zaher), data analyst. More projects on my [GitHub profile](https://github.com/Asmaa-zaher).
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f472b6,50:2c5364,100:0f2027&height=80&section=footer" width="100%" alt="" />
+<p align="center"><em>Built by <a href="https://github.com/Asmaa-zaher">Asmaa Zaher</a>, data analyst — more studies on her <a href="https://github.com/Asmaa-zaher">GitHub profile</a>.</em></p>
