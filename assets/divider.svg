@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='30' viewBox='0 0 900 30'>
+<line x1='60' y1='15' x2='840' y2='15' stroke='#D63384' stroke-width='1' stroke-opacity='0.5'/>
+<circle r='3' fill='#D63384'><animateMotion path='M60 15 H 840' dur='6s' repeatCount='indefinite'/></circle>
+<text x='450' y='20' text-anchor='middle' font-family='Georgia, serif' font-size='12' fill='#FBF3E8' stroke='none'>·</text>
+<rect x='435' y='7' width='30' height='16' fill='#FBF3E8'/>
+<text x='450' y='20' text-anchor='middle' font-family='Georgia, serif' font-size='13' font-style='italic' fill='#D63384'>§</text>
+</svg>
