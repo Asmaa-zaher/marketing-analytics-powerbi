@@ -22,8 +22,13 @@
 
 ## 03 · The dashboard
 
-<!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
-> 🖼️ Dashboard images coming soon.
+<p align="center">
+  <img src="images/dashboard-1-campaign-overview.jpg" alt="Marketing campaign overview" width="92%" />
+</p>
+
+<p align="center">
+  <img src="images/dashboard-2-performance-insights.jpg" alt="Marketing performance insights" width="92%" />
+</p>
 
 <br>
 
